@@ -11,3 +11,6 @@ def login(request):
 
 def history(request):
     return render(request, 'history.html')
+
+def profile(request):
+    return render(request, 'profile.html')
