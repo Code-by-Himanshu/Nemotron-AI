@@ -170,4 +170,4 @@ The objective of Nemotron AI is to gain practical experience in backend engineer
 
 ⭐ If you find this project interesting, consider giving the repository a star!
 
-**Built with Python, Django & NVIDIA Nemotron AI.**
+**Built with Python, Django & NVIDIA's Nemotron 3 Ultra API Key.**
