@@ -126,10 +126,6 @@ python manage.py migrate
 python manage.py runserver
 ```
 
-Open the application:
-
-[http://127.0.0.1:8000/](http://127.0.0.1:8000/)
-
 ## 🧠 AI Model Configuration
 
 Nemotron AI is designed to use NVIDIA's hosted Nemotron model through an OpenAI-compatible API interface.
