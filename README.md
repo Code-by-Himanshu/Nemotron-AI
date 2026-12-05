@@ -24,7 +24,7 @@ It combines Django's backend capabilities with NVIDIA Nemotron's language model 
 | HTML                    | Web page structure                      |
 | CSS                     | Frontend styling                        |
 | JavaScript              | Frontend interactions                   |
-| SQLite                  | Database (default Django configuration) |
+| MySQL                   | Database |
 
 ## 📁 Project Structure
 
