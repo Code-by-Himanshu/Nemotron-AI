@@ -19,7 +19,7 @@ It combines Django's backend capabilities with NVIDIA Nemotron's language model 
 | Python                  | Core programming language               |
 | Django                  | Backend web framework                   |
 | NVIDIA Nemotron 3 Ultra | AI language model                       |
-| NVIDIA API              | AI model integration                    |
+| Nemotron 3 Ultra API             integration                    |
 | OpenAI Python SDK       | API communication                       |
 | HTML                    | Web page structure                      |
 | CSS                     | Frontend styling                        |
