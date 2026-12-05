@@ -159,11 +159,10 @@ The NVIDIA API key should be securely managed through environment variables and 
 
 The objective of Nemotron AI is to gain practical experience in backend engineering, AI integration, and Large Language Model application development by building a functional web-based AI assistant.
 
-## 👨‍💻 Developer
 
 **Himanshu Prajapati**
 
-Aspiring Backend & AI Engineer
+**B.Tech IT Student**
 
 - GitHub: [https://github.com/Himanshu-Prajapati-25](https://github.com/Himanshu-Prajapati-25)
 
