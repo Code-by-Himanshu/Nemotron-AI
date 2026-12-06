@@ -2,7 +2,7 @@
 
 **An AI-powered chatbot built with Python, Django, using NVIDIA's Nemotron 3 Ultra API Key.**
 
-Nemotron AI is a web-based chatbot project focused on integrating Large Language Models (LLMs) into a Django application. It aims to provide an interactive AI assistant experience through a modern web interface powered by NVIDIA Nemotron.
+Nemotron AI is a web-based chatbot project focused on integrating Nvidia's Nemotron 3 Utra API Key into a Django application. It aims to provide an interactive AI assistant experience through a modern web interface powered by NVIDIA Nemotron.
 
 ---
 
@@ -19,12 +19,12 @@ It combines Django's backend capabilities with NVIDIA Nemotron's language model 
 | Python                  | Core programming language               |
 | Django                  | Backend web framework                   |
 | NVIDIA Nemotron 3 Ultra | AI language model                       |
-| NVIDIA API              | AI model integration                    |
+| Nemotron 3 Ultra API             integration                    |
 | OpenAI Python SDK       | API communication                       |
 | HTML                    | Web page structure                      |
 | CSS                     | Frontend styling                        |
 | JavaScript              | Frontend interactions                   |
-| SQLite                  | Database (default Django configuration) |
+| MySQL                   | Database |
 
 ## 📁 Project Structure
 
