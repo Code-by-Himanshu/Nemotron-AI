@@ -38,6 +38,7 @@ INSTALLED_APPS = [
     'django.contrib.messages',
     'django.contrib.staticfiles',
     'chat' #this is chat app of Nemotron django project
+    'accounts' #this app is created to manage users account
 ]
 
 MIDDLEWARE = [
